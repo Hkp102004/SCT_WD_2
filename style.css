@@ -1,0 +1,101 @@
+body {
+    background-image: url("images/1169180.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    font-family: "Acme", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.container {
+    width: 350px;
+    text-align: center;
+    /* height: 400px; */
+    margin: auto;
+    margin-top: 150px;
+    border-radius: 20px;
+    transition: all 0.5s ease-in-out;
+    backdrop-filter: blur(10px);
+    border: 1px solid black;
+    color: black;
+    padding: 20px;
+}
+
+.stopwatch{
+    font-size: 30px;
+}
+.container:hover{
+    box-shadow: 0 0 20px white, 0 0 40px white, 0 0 60px white, 0 0 80px white;
+}
+.buttons{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px;
+}
+button{
+    width: 80px;
+    height: 30px;
+    border-radius: 10px;
+    transition: all 0.3s ease-in-out;
+    font-family: "Acme", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+button:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+}
+.start{
+    background-color: #76B947;
+}
+.stop{
+    background-color: #2F5233;
+}
+.reset{
+    background-color: #B1D8B7
+}
+.lap{
+    background-color: #94C973;
+}
+.laps{
+    margin-top: 10px;
+    max-height: 200px;
+    overflow: auto;
+    border-top: 1px solid white;
+}
+.lap-item{
+    background-color: #B1D8B7;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 5px 0;
+    font-size: 1em;
+    font-family: "Acme", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    animation: fadeIn 0.3s ease-in-out;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+}
+.logo{
+    height: 50px;
+    width: auto;
+    position: absolute;
+    left: 38%;
+    top: 20%;
+}
+.bk{
+    position: absolute;
+    height: 200px;
+    width: auto;
+}
+.happy{
+    height: 170px;
+    width: auto;
+    position: absolute;
+    left: 48%;
+    top: 20%;
+}
